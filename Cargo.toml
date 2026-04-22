@@ -14,7 +14,6 @@ members = [
     "ts_dataplane",
     "ts_devtools",
     "ts_disco_protocol",
-    "ts_disco_protocol",
     "ts_dynbitset",
     "ts_elixir/native/ts_elixir",
     "ts_ffi",
